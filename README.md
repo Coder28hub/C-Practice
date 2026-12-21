@@ -1,8 +1,8 @@
 # 💻 C-Practice
 
-### My journey of learning C Programming from scratch.
+### A collection of my C programming practice programs, coding exercises and implementations.
 
-Welcome to my C Programming Practice Repository! This repository contains programs, coding exercises and concepts that I learn and practice using Code::Blocks.
+Welcome to my C Programming Practice Repository! This repository documents my progress in C programming as part of my studies, using Code::Blocks.
 
 ## 📚 Topics Covered
 
