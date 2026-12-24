@@ -7,9 +7,9 @@ Welcome to my C Programming Practice Repository! This repository documents my pr
 ## 📚 Topics Covered
 
 - ✅ Basics
-- 🔄 Data Types
-- 🔄 Operators
-- 🔄 Conditional Statements
+- ✅ Data Types
+- ✅ Operators
+- ✅ Conditional Statements
 - 🔄 Loops
 - 🔄 Patterns
 - 🔄 Arrays
@@ -49,7 +49,10 @@ To improve my programming logic, problem-solving skills and understanding of C p
 
 ## 📈 Progress
 
-**Day 01:** Completed 20 Basic C Programs.
+**\*\*Day 01 : \*\*** Completed 20 Basic C Programs.  
+**\*\*Day 02 : \*\*** Completed 20 Data-Types C Programs.  
+**\*\*Day 03 : \*\*** Completed 15 Operators C Programs.  
+**\*\*Day 04 : \*\*** Completed 15 Conditional-Statements C Programs.
 
 ---
 
